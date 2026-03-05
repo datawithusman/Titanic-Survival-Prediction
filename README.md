@@ -44,6 +44,3 @@ Random Forest performed the best with an accuracy of approximately **82%**.
   ## Author
   Muhammad Usman
 
-## Author
-
-Usman
